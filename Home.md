@@ -1,9 +1,9 @@
-Welcome to the cafenotoir wiki!
+Welcome to the cafenotoire wiki!
 
 Some thoughts about the project will go here.
 
 ***
 
-[Data Models](https://github.com/omgjlk/cafenotoir/wiki/Data-models) (How the data exists)
+[Data Models](https://github.com/omgjlk/cafenotoire/wiki/Data-models) (How the data exists)
 
-[Personas](https://github.com/omgjlk/cafenotoir/wiki/Personas) (The people who would use the site)
+[Personas](https://github.com/omgjlk/cafenotoire/wiki/Personas) (The people who would use the site)
