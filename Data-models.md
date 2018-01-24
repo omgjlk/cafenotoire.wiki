@@ -1,5 +1,3 @@
-Some thoughts about the data model(s)
-
 ### Review
 The basic heart of this app is a review of a coffee.
 
@@ -7,9 +5,13 @@ The basic heart of this app is a review of a coffee.
 | --- | --- | --- | --- | --- | --- |
 | int | string | int | float | string | int |
 
-A review belongs to a reviewer.
-A review belongs to a coffee.
-A review belongs to a serving.
+* A review belongs to a reviewer.
+* A review belongs to a coffee.
+* A review belongs to a serving.
+
+
+***
+
 
 ### Coffee
 You can't review without the brew.
@@ -18,9 +20,13 @@ You can't review without the brew.
 | --- | --- | --- |
 | int | int | string |
 
-A coffee has many reviewers.
-A coffee has many servings.
-A coffee belongs to a roaster.
+* A coffee has many reviewers.
+* A coffee has many servings.
+* A coffee belongs to a roaster.
+
+
+***
+
 
 ### Roaster
 They take the beans and make the magic happen.
@@ -29,7 +35,11 @@ They take the beans and make the magic happen.
 | --- | --- | --- |
 | int | string | string |
 
-A roaster has many coffees.
+* A roaster has many coffees.
+
+
+***
+
 
 ### Reviewer
 Yeah, well, you know, that's just, like, your opinion, man.
@@ -38,7 +48,11 @@ Yeah, well, you know, that's just, like, your opinion, man.
 | --- | --- | --- |
 | int | string | string |
 
-A reviewer has many reviews.
+* A reviewer has many reviews.
+
+
+***
+
 
 ### Serving
 Open face, insert coffee.
@@ -47,4 +61,4 @@ Open face, insert coffee.
 | --- | --- |
 | int | string |
 
-A serving has many reviews.
+* A serving has many reviews.
