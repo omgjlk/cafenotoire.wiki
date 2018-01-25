@@ -3,7 +3,7 @@ The basic heart of this app is a review of a coffee.
 
 | coffee_id  | grind | serving_id | rating | notes | reviewer_id |
 | --- | --- | --- | --- | --- | --- |
-| int | string | int | float | string | int |
+| int | string | int | float | text | int |
 
 * A review belongs to a reviewer.
 * A review belongs to a coffee.
